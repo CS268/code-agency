@@ -1110,7 +1110,8 @@
   "common.back": {
     "fr": "← Retour au site",
     "en": "← Back to site",
-    "nl": "← Terug naar de site"
+    "nl": "← Terug naar de site",
+    "zh": "← 返回网站"
   },
   "concierge.hero.badge": {
     "fr": "✨ NOUVEAU SERVICE",
@@ -1595,177 +1596,212 @@
   "intake.page.title": {
     "fr": "Formulaire Intake — AI Concierge | JCODE Agency",
     "en": "Intake Form — AI Concierge | JCODE Agency",
-    "nl": "Intakeformulier — AI Concierge | JCODE Agency"
+    "nl": "Intakeformulier — AI Concierge | JCODE Agency",
+    "zh": "客户信息表 — AI Concierge | JCODE Agency"
   },
   "intake.title": {
     "fr": "📋 Formulaire Intake",
     "en": "📋 Intake Form",
-    "nl": "📋 Intakeformulier"
+    "nl": "📋 Intakeformulier",
+    "zh": "📋 客户信息表"
   },
   "intake.subtitle": {
     "fr": "AI Concierge — JCODE Agency | 5 minutes pour démarrer votre automatisation",
     "en": "AI Concierge — JCODE Agency | 5 minutes to start your automation",
-    "nl": "AI Concierge — JCODE Agency | 5 minuten om uw automatisering te starten"
+    "nl": "AI Concierge — JCODE Agency | 5 minuten om uw automatisering te starten",
+    "zh": "AI Concierge — JCODE Agency | 只需 5 分钟，开启您的自动化"
   },
   "intake.label.business": {
     "fr": "Nom du commerce",
     "en": "business name",
-    "nl": "Bedrijfsnaam"
+    "nl": "Bedrijfsnaam",
+    "zh": "商家名称"
   },
   "intake.placeholder.business": {
     "fr": "Ex: Salon Élégance",
     "en": "E.g.: Elegant Salon",
-    "nl": "Bv: Salon Elegantie"
+    "nl": "Bv: Salon Elegantie",
+    "zh": "例如：优雅美发沙龙"
   },
   "intake.label.sector": {
     "fr": "Secteur d'activité",
     "en": "Industry",
-    "nl": "Sector"
+    "nl": "Sector",
+    "zh": "所属行业"
   },
   "intake.sector.select": {
     "fr": "— Sélectionnez —",
     "en": "— Select —",
-    "nl": "— Selecteer —"
+    "nl": "— Selecteer —",
+    "zh": "— 请选择 —"
   },
   "intake.sector.coiffeur": {
     "fr": "Coiffeur / Barbier",
     "en": "Hairdresser / Barber",
-    "nl": "Kapper / Barbier"
+    "nl": "Kapper / Barbier",
+    "zh": "理发师 / 理发店"
   },
   "intake.sector.boulanger": {
     "fr": "Boulanger / Pâtissier",
     "en": "Baker / Pastry Chef",
-    "nl": "Bakker / Banketbakker"
+    "nl": "Bakker / Banketbakker",
+    "zh": "面包师 / 糕点师"
   },
   "intake.sector.restaurant": {
     "fr": "Restaurant / Snack",
     "en": "Restaurant / Snack Bar",
-    "nl": "Restaurant / Snackbar"
+    "nl": "Restaurant / Snackbar",
+    "zh": "餐厅 / 小吃店"
   },
   "intake.sector.airbnb": {
     "fr": "Hôte commerce",
     "en": "business host",
-    "nl": "commerce-host"
+    "nl": "commerce-host",
+    "zh": "商务房东"
   },
   "intake.sector.boucherie": {
     "fr": "Boucherie / Épicerie",
     "en": "Butcher / Grocery",
-    "nl": "Slagerij / Kruidenier"
+    "nl": "Slagerij / Kruidenier",
+    "zh": "肉店 / 杂货店"
   },
   "intake.sector.sante": {
     "fr": "Santé / Bien-être",
     "en": "Health / Wellness",
-    "nl": "Gezondheid / Welzijn"
+    "nl": "Gezondheid / Welzijn",
+    "zh": "健康 / 养生"
   },
   "intake.sector.commerce": {
     "fr": "Commerce / Boutique",
     "en": "Retail / Boutique",
-    "nl": "Handel / Boetiek"
+    "nl": "Handel / Boetiek",
+    "zh": "零售 / 精品店"
   },
   "intake.sector.autre": {
     "fr": "Autre",
     "en": "Other",
-    "nl": "Andere"
+    "nl": "Andere",
+    "zh": "其他"
   },
   "intake.label.employees": {
     "fr": "Nombre d'employés",
     "en": "Number of employees",
-    "nl": "Aantal werknemers"
+    "nl": "Aantal werknemers",
+    "zh": "员工人数"
   },
   "intake.emp.justeMoi": {
     "fr": "Juste moi",
     "en": "Just me",
-    "nl": "Alleen ik"
+    "nl": "Alleen ik",
+    "zh": "仅我一人"
   },
   "intake.label.website": {
     "fr": "Site web actuel (optionnel)",
     "en": "Current website (optional)",
-    "nl": "Huidige website (optioneel)"
+    "nl": "Huidige website (optioneel)",
+    "zh": "当前网站（可选）"
   },
   "intake.label.tools": {
     "fr": "Outils digitaux utilisés",
     "en": "Digital tools used",
-    "nl": "Gebruikte digitale tools"
+    "nl": "Gebruikte digitale tools",
+    "zh": "使用的数字工具"
   },
   "intake.tool.reservation": {
     "fr": "Réservation en ligne",
     "en": "Online booking",
-    "nl": "Online reservering"
+    "nl": "Online reservering",
+    "zh": "在线预订"
   },
   "intake.tool.aucun": {
     "fr": "Aucun",
     "en": "None",
-    "nl": "Geen"
+    "nl": "Geen",
+    "zh": "无"
   },
   "intake.label.timewasters": {
     "fr": "Vos 3 plus grosses pertes de temps",
     "en": "Your 3 biggest time wasters",
-    "nl": "Uw 3 grootste tijdverspillingen"
+    "nl": "Uw 3 grootste tijdverspillingen",
+    "zh": "最耗费您时间的 3 件事"
   },
   "intake.placeholder.timewasters": {
     "fr": "Ex: Répondre aux mêmes questions, gérer les réservations manuellement, faire les factures...",
     "en": "E.g.: Answering the same questions, managing bookings manually, doing invoices...",
-    "nl": "Bv: Dezelfde vragen beantwoorden, reserveringen handmatig beheren, facturen maken..."
+    "nl": "Bv: Dezelfde vragen beantwoorden, reserveringen handmatig beheren, facturen maken...",
+    "zh": "例如：重复回答相同的问题、手动管理预订、开具发票……"
   },
   "intake.label.repetitive": {
     "fr": "Processus répétitifs quotidiens",
     "en": "Daily repetitive processes",
-    "nl": "Dagelijkse repetitieve processen"
+    "nl": "Dagelijkse repetitieve processen",
+    "zh": "每日重复性流程"
   },
   "intake.placeholder.repetitive": {
     "fr": "Ex: Envoyer des rappels RDV, poster sur les réseaux, répondre aux avis...",
     "en": "E.g.: Sending appointment reminders, posting on social media, replying to reviews...",
-    "nl": "Bv: Afspraakherinneringen sturen, posten op sociale media, reviews beantwoorden..."
+    "nl": "Bv: Afspraakherinneringen sturen, posten op sociale media, reviews beantwoorden...",
+    "zh": "例如：发送预约提醒、在社交媒体发帖、回复评价……"
   },
   "intake.label.budget": {
     "fr": "Budget mensuel envisagé",
     "en": "Planned monthly budget",
-    "nl": "Voorzien maandelijks budget"
+    "nl": "Voorzien maandelijks budget",
+    "zh": "预计月预算"
   },
   "intake.label.techlevel": {
     "fr": "Votre niveau tech (1=débutant, 5=expert)",
     "en": "Your tech level (1=beginner, 5=expert)",
-    "nl": "Uw tech-niveau (1=beginner, 5=expert)"
+    "nl": "Uw tech-niveau (1=beginner, 5=expert)",
+    "zh": "您的技术水平（1=初学者，5=专家）"
   },
   "intake.label.goal": {
     "fr": "Votre objectif à 3 mois",
     "en": "Your 3-month goal",
-    "nl": "Uw doel op 3 maanden"
+    "nl": "Uw doel op 3 maanden",
+    "zh": "您的 3 个月目标"
   },
   "intake.placeholder.goal": {
     "fr": "Ex: Automatiser mes réservations, gagner 10h/semaine, ne plus oublier de relancer les clients...",
     "en": "E.g.: Automate my bookings, save 10h/week, never forget to follow up with clients...",
-    "nl": "Bv: Mijn reserveringen automatiseren, 10u/week winnen, klanten niet meer vergeten op te volgen..."
+    "nl": "Bv: Mijn reserveringen automatiseren, 10u/week winnen, klanten niet meer vergeten op te volgen...",
+    "zh": "例如：自动化我的预订、每周节省 10 小时、不再忘记跟进客户……"
   },
   "intake.label.email": {
     "fr": "Email de contact",
     "en": "Contact email",
-    "nl": "Contact e-mail"
+    "nl": "Contact e-mail",
+    "zh": "联系邮箱"
   },
   "intake.placeholder.email": {
     "fr": "votre@email.com",
     "en": "your@email.com",
-    "nl": "uw@email.com"
+    "nl": "uw@email.com",
+    "zh": "your@email.com"
   },
   "intake.consent": {
     "fr": "J'accepte que mes données soient traitées par JCODE Agency dans le cadre de cette demande, conformément au <a href=\"privacy-policy.html\" style=\"color:var(--primary)\">RGPD</a>. Je peux retirer mon consentement à tout moment.",
     "en": "I agree that my data will be processed by JCODE Agency as part of this request, in accordance with <a href=\"privacy-policy.html\" style=\"color:var(--primary)\">GDPR</a>. I can withdraw my consent at any time.",
-    "nl": "Ik ga ermee akkoord dat mijn gegevens worden verwerkt door JCODE Agency in het kader van deze aanvraag, conform de <a href=\"privacy-policy.html\" style=\"color:var(--primary)\">AVG</a>. Ik kan mijn toestemming op elk moment intrekken."
+    "nl": "Ik ga ermee akkoord dat mijn gegevens worden verwerkt door JCODE Agency in het kader van deze aanvraag, conform de <a href=\"privacy-policy.html\" style=\"color:var(--primary)\">AVG</a>. Ik kan mijn toestemming op elk moment intrekken.",
+    "zh": "我同意 JCODE Agency 为处理本次申请而处理我的数据，依据<a href=\"privacy-policy.html\" style=\"color:var(--primary)\">《通用数据保护条例》（GDPR）</a>。我可以随时撤回同意。"
   },
   "intake.submit": {
     "fr": "Envoyer mon formulaire →",
     "en": "Submit my form →",
-    "nl": "Verstuur mijn formulier →"
+    "nl": "Verstuur mijn formulier →",
+    "zh": "提交我的表单 →"
   },
   "intake.success.title": {
     "fr": "🎉 Formulaire envoyé !",
     "en": "🎉 Form submitted!",
-    "nl": "🎉 Formulier verzonden!"
+    "nl": "🎉 Formulier verzonden!",
+    "zh": "🎉 表单已提交！"
   },
   "intake.success.desc": {
     "fr": "Merci ! Je reviens vers vous sous 24h avec les prochaines étapes.<br>Vérifiez votre boîte email (et les spams).",
     "en": "Thank you! I'll get back to you within 24h with next steps.<br>Check your inbox (and spam folder).",
-    "nl": "Bedankt! Ik kom binnen 24u bij u terug met de volgende stappen.<br>Controleer uw mailbox (en spam)."
+    "nl": "Bedankt! Ik kom binnen 24u bij u terug met de volgende stappen.<br>Controleer uw mailbox (en spam).",
+    "zh": "谢谢！我将在 24 小时内与您联系，告知后续步骤。<br>请查看您的邮箱（包括垃圾邮件箱）。"
   },
   "aoa.page.title": {
     "fr": "AOA Framework — JCODE Agency",
@@ -3081,7 +3117,8 @@
   "intake.meta.title": {
     "fr": "Formulaire Intake — AI Concierge | JCODE Agency",
     "en": "Intake Form — AI Concierge | JCODE Agency",
-    "nl": "Intakeformulier — AI Concierge | JCODE Agency"
+    "nl": "Intakeformulier — AI Concierge | JCODE Agency",
+    "zh": "客户信息表 — AI Concierge | JCODE Agency"
   },
   "aoa.meta.title": {
     "fr": "AOA Framework — JCODE Agency",

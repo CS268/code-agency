@@ -62,6 +62,7 @@ h1{font-size:2rem;font-weight:800;text-align:center;margin-bottom:8px}
   <a href="#" class="lang-btn" data-lang="fr" onclick="setLanguage('fr'); return false;">FR</a>
   <a href="#" class="lang-btn" data-lang="nl" onclick="setLanguage('nl'); return false;">NL</a>
   <a href="#" class="lang-btn" data-lang="en" onclick="setLanguage('en'); return false;">EN</a>
+<a href="#" class="lang-btn" data-lang="zh" onclick="setLanguage('zh'); return false;">中文</a>
 </div>
 </nav>
 <div class="container">
@@ -187,6 +188,14 @@ labels.forEach((l,i)=>{l.classList.toggle('active',i<n)});
 }
 setStars(3);
 
+const INTAKE_MSG={
+fr:{send:"Erreur lors de l'envoi. Merci de réessayer ou de me contacter directement.",net:"Erreur de connexion. Merci de réessayer ou de me contacter directement."},
+nl:{send:"Fout bij het verzenden. Probeer het opnieuw of neem rechtstreeks contact met mij op.",net:"Verbindingsfout. Probeer het opnieuw of neem rechtstreeks contact met mij op."},
+en:{send:"Error while sending. Please try again or contact me directly.",net:"Connection error. Please try again or contact me directly."},
+zh:{send:"发送时出错，请重试或直接联系我。",net:"连接错误，请重试或直接联系我。"}
+};
+function intakeMsg(k){var l='fr';try{l=localStorage.getItem('jcode_lang')||'fr';}catch(e){}return (INTAKE_MSG[l]||INTAKE_MSG.fr)[k];}
+
 function submitIntake(e){
 e.preventDefault();
 const form=e.target;
@@ -212,11 +221,11 @@ fetch(WEBHOOK_URL,{method:'POST',headers:{'Content-Type':'application/json','Acc
     if(response.ok){
         showSuccess();
     }else{
-        alert("Erreur lors de l'envoi. Merci de réessayer ou de me contacter directement.");
+        alert(intakeMsg('send'));
     }
 })
 .catch(()=>{
-    alert("Erreur de connexion. Merci de réessayer ou de me contacter directement.");
+    alert(intakeMsg('net'));
 });
 }
 function showSuccess(){
