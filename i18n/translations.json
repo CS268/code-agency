@@ -587,207 +587,248 @@
   "privacy_short.title": {
     "fr": "Politique de Confidentialité",
     "en": "Privacy Policy",
-    "nl": "Privacybeleid"
+    "nl": "Privacybeleid",
+    "zh": "隐私政策"
   },
   "privacy_short.subtitle": {
     "fr": "JCODE Agency — Conformité RGPD & loi belge du 30 juillet 2018",
     "en": "JCODE Agency — GDPR compliance & Belgian law of 30 July 2018",
-    "nl": "JCODE Agency — Conform AVG & Belgische wet van 30 juli 2018"
+    "nl": "JCODE Agency — Conform AVG & Belgische wet van 30 juli 2018",
+    "zh": "JCODE Agency — 符合 GDPR 及比利时 2018 年 7 月 30 日法律（本译文仅供参考，如有差异以法语版本为准）"
   },
   "privacy_short.s1_title": {
     "fr": "1. Responsable du traitement",
     "en": "1. Data Controller",
-    "nl": "1. Verwerkingsverantwoordelijke"
+    "nl": "1. Verwerkingsverantwoordelijke",
+    "zh": "1. 数据控制者"
   },
   "privacy_short.s1_text": {
     "fr": "<strong>JCODE Agency</strong><br>Email : <a href='mailto:contact@jcode.store'>contact@jcode.store</a><br>Téléphone : 0466/06.22.73<br>Siège : Mons, Belgique",
     "en": "<strong>JCODE Agency</strong><br>Email: <a href='mailto:contact@jcode.store'>contact@jcode.store</a><br>Phone: 0466/06.22.73<br>HQ: Mons, Belgium",
-    "nl": "<strong>JCODE Agency</strong><br>E-mail: <a href='mailto:contact@jcode.store'>contact@jcode.store</a><br>Telefoon: 0466/06.22.73<br>Zetel: Bergen, België"
+    "nl": "<strong>JCODE Agency</strong><br>E-mail: <a href='mailto:contact@jcode.store'>contact@jcode.store</a><br>Telefoon: 0466/06.22.73<br>Zetel: Bergen, België",
+    "zh": "<strong>JCODE Agency</strong><br>电子邮件：<a href='mailto:contact@jcode.store'>contact@jcode.store</a><br>电话：0466/06.22.73<br>总部：比利时蒙斯"
   },
   "privacy_short.s2_title": {
     "fr": "2. Données collectées",
     "en": "2. Data Collected",
-    "nl": "2. Verzamelde gegevens"
+    "nl": "2. Verzamelde gegevens",
+    "zh": "2. 收集的数据"
   },
   "privacy_short.s2_intro": {
     "fr": "Nous collectons uniquement les données strictement nécessaires à la création de votre site vitrine :",
     "en": "We only collect data strictly necessary for creating your showcase website:",
-    "nl": "Wij verzamelen alleen gegevens die strikt noodzakelijk zijn voor het maken van uw vitrine-website:"
+    "nl": "Wij verzamelen alleen gegevens die strikt noodzakelijk zijn voor het maken van uw vitrine-website:",
+    "zh": "我们仅收集制作您的展示网站所严格必需的数据："
   },
   "privacy_short.s2_business": {
     "fr": "<strong>Nom du commerce</strong> — pour personnaliser le site",
     "en": "<strong>business name</strong> — to personalize the site",
-    "nl": "<strong>Bedrijfsnaam</strong> — om de site te personaliseren"
+    "nl": "<strong>Bedrijfsnaam</strong> — om de site te personaliseren",
+    "zh": "<strong>商家名称</strong> — 用于个性化网站"
   },
   "privacy_short.s2_type": {
     "fr": "<strong>Type de commerce</strong> — pour adapter le design",
     "en": "<strong>business type</strong> — to adapt the design",
-    "nl": "<strong>Bedrijfstype</strong> — om het ontwerp aan te passen"
+    "nl": "<strong>Bedrijfstype</strong> — om het ontwerp aan te passen",
+    "zh": "<strong>商家类型</strong> — 用于调整设计"
   },
   "privacy_short.s2_city": {
     "fr": "<strong>Ville</strong> — pour le référencement local",
     "en": "<strong>City</strong> — for local SEO",
-    "nl": "<strong>Stad</strong> — voor lokale SEO"
+    "nl": "<strong>Stad</strong> — voor lokale SEO",
+    "zh": "<strong>城市</strong> — 用于本地搜索排名"
   },
   "privacy_short.s2_address": {
     "fr": "<strong>Adresse complète</strong> — pour les mentions légales",
     "en": "<strong>Full address</strong> — for legal notices",
-    "nl": "<strong>Volledig adres</strong> — voor wettelijke vermeldingen"
+    "nl": "<strong>Volledig adres</strong> — voor wettelijke vermeldingen",
+    "zh": "<strong>完整地址</strong> — 用于法律声明"
   },
   "privacy_short.s2_email": {
     "fr": "<strong>Email</strong> — pour vous envoyer le site et la facture",
     "en": "<strong>Email</strong> — to send you the site and invoice",
-    "nl": "<strong>E-mail</strong> — om u de site en factuur te sturen"
+    "nl": "<strong>E-mail</strong> — om u de site en factuur te sturen",
+    "zh": "<strong>电子邮件</strong> — 用于向您发送网站和发票"
   },
   "privacy_short.s2_highlight": {
     "fr": "Aucune donnée sensible n'est collectée (santé, religion, origine, etc.).",
     "en": "No sensitive data is collected (health, religion, origin, etc.).",
-    "nl": "Er worden geen gevoelige gegevens verzameld (gezondheid, religie, afkomst, enz.)."
+    "nl": "Er worden geen gevoelige gegevens verzameld (gezondheid, religie, afkomst, enz.).",
+    "zh": "我们不收集任何敏感数据（健康、宗教、出身等）。"
   },
   "privacy_short.s3_title": {
     "fr": "3. Base légale",
     "en": "3. Legal Basis",
-    "nl": "3. Rechtsgrond"
+    "nl": "3. Rechtsgrond",
+    "zh": "3. 法律依据"
   },
   "privacy_short.s3_text": {
     "fr": "Le traitement repose sur <strong>l'article 6.1.b du RGPD</strong> : exécution du contrat. Les données collectées sont indispensables à la fourniture du service commandé (site vitrine personnalisé).",
     "en": "Processing is based on <strong>Article 6.1.b of the GDPR</strong>: performance of a contract. The data collected is essential to provide the service you ordered (a personalised showcase website).",
-    "nl": "De verwerking is gebaseerd op <strong>artikel 6.1.b van de AVG</strong>: uitvoering van de overeenkomst. De verzamelde gegevens zijn noodzakelijk voor de levering van de bestelde dienst (gepersonaliseerde etalagesite)."
+    "nl": "De verwerking is gebaseerd op <strong>artikel 6.1.b van de AVG</strong>: uitvoering van de overeenkomst. De verzamelde gegevens zijn noodzakelijk voor de levering van de bestelde dienst (gepersonaliseerde etalagesite).",
+    "zh": "处理依据为 <strong>GDPR 第 6 条第 1 款 b 项</strong>：合同履行。所收集的数据对于提供您订购的服务（个性化展示网站）必不可少。"
   },
   "privacy_short.s4_title": {
     "fr": "4. Sous-traitants",
     "en": "4. Subcontractors",
-    "nl": "4. Onderaannemers"
+    "nl": "4. Onderaannemers",
+    "zh": "4. 数据处理方（分包商）"
   },
   "privacy_short.s4_stripe": {
     "fr": "<strong>Stripe</strong> — paiements (certifié PCI-DSS)",
     "en": "<strong>Stripe</strong> — payments (PCI-DSS certified)",
-    "nl": "<strong>Stripe</strong> — betalingen (PCI-DSS gecertificeerd)"
+    "nl": "<strong>Stripe</strong> — betalingen (PCI-DSS gecertificeerd)",
+    "zh": "<strong>Stripe</strong> — 支付（已通过 PCI-DSS 认证）"
   },
   "privacy_short.s4_render": {
     "fr": "<strong>Render</strong> — serveur de génération",
     "en": "<strong>Render</strong> — generation server",
-    "nl": "<strong>Render</strong> — generatieserver"
+    "nl": "<strong>Render</strong> — generatieserver",
+    "zh": "<strong>Render</strong> — 生成服务器"
   },
   "privacy_short.s4_vercel": {
     "fr": "<strong>Vercel</strong> — déploiement du site client",
     "en": "<strong>Vercel</strong> — client site deployment",
-    "nl": "<strong>Vercel</strong> — deployment van de klantsite"
+    "nl": "<strong>Vercel</strong> — deployment van de klantsite",
+    "zh": "<strong>Vercel</strong> — 客户网站部署"
   },
   "privacy_short.s4_github": {
     "fr": "<strong>GitHub Pages</strong> — hébergement du site client",
     "en": "<strong>GitHub Pages</strong> — client site hosting",
-    "nl": "<strong>GitHub Pages</strong> — hosting van de klantsite"
+    "nl": "<strong>GitHub Pages</strong> — hosting van de klantsite",
+    "zh": "<strong>GitHub Pages</strong> — 客户网站托管"
   },
   "privacy_short.s4_google": {
     "fr": "<strong>Google Places API</strong> — recherche de photos (nom + ville uniquement)",
     "en": "<strong>Google Places API</strong> — photo search (name + city only)",
-    "nl": "<strong>Google Places API</strong> — fotozoekopdrachten (naam + stad alleen)"
+    "nl": "<strong>Google Places API</strong> — fotozoekopdrachten (naam + stad alleen)",
+    "zh": "<strong>Google Places API</strong> — 照片搜索（仅使用名称 + 城市）"
   },
   "privacy_short.s5_title": {
     "fr": "5. Vos droits RGPD (art. 15-22)",
     "en": "5. Your GDPR Rights (art. 15-22)",
-    "nl": "5. Uw AVG-rechten (art. 15-22)"
+    "nl": "5. Uw AVG-rechten (art. 15-22)",
+    "zh": "5. 您的 GDPR 权利（第 15–22 条）"
   },
   "privacy_short.s5_intro": {
     "fr": "Contactez <a href='mailto:contact@jcode.store'>contact@jcode.store</a> pour exercer vos droits :",
     "en": "Contact <a href='mailto:contact@jcode.store'>contact@jcode.store</a> to exercise your rights:",
-    "nl": "Neem contact op met <a href='mailto:contact@jcode.store'>contact@jcode.store</a> om uw rechten uit te oefenen:"
+    "nl": "Neem contact op met <a href='mailto:contact@jcode.store'>contact@jcode.store</a> om uw rechten uit te oefenen:",
+    "zh": "如需行使您的权利，请联系 <a href='mailto:contact@jcode.store'>contact@jcode.store</a>："
   },
   "privacy_short.s5_access": {
     "fr": "<strong>Art. 15</strong> — Droit d'accès (copie de vos données)",
     "en": "<strong>Art. 15</strong> — Right of access (copy of your data)",
-    "nl": "<strong>Art. 15</strong> — Recht van inzage (kopie van uw gegevens)"
+    "nl": "<strong>Art. 15</strong> — Recht van inzage (kopie van uw gegevens)",
+    "zh": "<strong>第 15 条</strong> — 访问权（获取您数据的副本）"
   },
   "privacy_short.s5_rectification": {
     "fr": "<strong>Art. 16</strong> — Droit de rectification",
     "en": "<strong>Art. 16</strong> — Right to rectification",
-    "nl": "<strong>Art. 16</strong> — Recht op rectificatie"
+    "nl": "<strong>Art. 16</strong> — Recht op rectificatie",
+    "zh": "<strong>第 16 条</strong> — 更正权"
   },
   "privacy_short.s5_erasure": {
     "fr": "<strong>Art. 17</strong> — Droit à l'effacement (droit à l'oubli)",
     "en": "<strong>Art. 17</strong> — Right to erasure (right to be forgotten)",
-    "nl": "<strong>Art. 17</strong> — Recht op wissing (recht om vergeten te worden)"
+    "nl": "<strong>Art. 17</strong> — Recht op wissing (recht om vergeten te worden)",
+    "zh": "<strong>第 17 条</strong> — 删除权（被遗忘权）"
   },
   "privacy_short.s5_restriction": {
     "fr": "<strong>Art. 18</strong> — Droit à la limitation du traitement",
     "en": "<strong>Art. 18</strong> — Right to restriction of processing",
-    "nl": "<strong>Art. 18</strong> — Recht op beperking van de verwerking"
+    "nl": "<strong>Art. 18</strong> — Recht op beperking van de verwerking",
+    "zh": "<strong>第 18 条</strong> — 限制处理权"
   },
   "privacy_short.s5_portability": {
     "fr": "<strong>Art. 20</strong> — Droit à la portabilité",
     "en": "<strong>Art. 20</strong> — Right to data portability",
-    "nl": "<strong>Art. 20</strong> — Recht op overdraagbaarheid"
+    "nl": "<strong>Art. 20</strong> — Recht op overdraagbaarheid",
+    "zh": "<strong>第 20 条</strong> — 数据可携带权"
   },
   "privacy_short.s5_objection": {
     "fr": "<strong>Art. 21</strong> — Droit d'opposition (prospection)",
     "en": "<strong>Art. 21</strong> — Right to object (prospecting)",
-    "nl": "<strong>Art. 21</strong> — Recht van bezwaar (werving)"
+    "nl": "<strong>Art. 21</strong> — Recht van bezwaar (werving)",
+    "zh": "<strong>第 21 条</strong> — 反对权（营销推广）"
   },
   "privacy_short.s5_automated": {
     "fr": "<strong>Art. 22</strong> — Droit de ne pas être soumis à une décision automatisée",
     "en": "<strong>Art. 22</strong> — Right not to be subject to automated decision-making",
-    "nl": "<strong>Art. 22</strong> — Recht om niet aan geautomatiseerde besluitvorming te worden onderworpen"
+    "nl": "<strong>Art. 22</strong> — Recht om niet aan geautomatiseerde besluitvorming te worden onderworpen",
+    "zh": "<strong>第 22 条</strong> — 不受自动化决策约束的权利"
   },
   "privacy_short.s5_delay": {
     "fr": "<strong>Délai de réponse :</strong> 30 jours maximum.",
     "en": "<strong>Response time:</strong> 30 days maximum.",
-    "nl": "<strong>Responstijd:</strong> maximaal 30 dagen."
+    "nl": "<strong>Responstijd:</strong> maximaal 30 dagen.",
+    "zh": "<strong>答复期限：</strong>最长 30 天。"
   },
   "privacy_short.s6_title": {
     "fr": "6. Durée de conservation",
     "en": "6. Data Retention",
-    "nl": "6. Bewaartermijn"
+    "nl": "6. Bewaartermijn",
+    "zh": "6. 保存期限"
   },
   "privacy_short.s6_creation": {
     "fr": "Données de création : 5 ans (prescription légale)",
     "en": "Creation data: 5 years (legal prescription)",
-    "nl": "Creatiegegevens: 5 jaar (wettelijke verjaring)"
+    "nl": "Creatiegegevens: 5 jaar (wettelijke verjaring)",
+    "zh": "制作数据：5 年（法定时效）"
   },
   "privacy_short.s6_billing": {
     "fr": "Données de facturation : 7 ans (obligation fiscale)",
     "en": "Billing data: 7 years (tax obligation)",
-    "nl": "Facturatiegegevens: 7 jaar (fiscale verplichting)"
+    "nl": "Facturatiegegevens: 7 jaar (fiscale verplichting)",
+    "zh": "账单数据：7 年（税务义务）"
   },
   "privacy_short.s6_logs": {
     "fr": "Logs serveur : 30 jours maximum",
     "en": "Server logs: 30 days maximum",
-    "nl": "Serverlogs: maximaal 30 dagen"
+    "nl": "Serverlogs: maximaal 30 dagen",
+    "zh": "服务器日志：最长 30 天"
   },
   "privacy_short.s7_title": {
     "fr": "7. Cookies",
     "en": "7. Cookies",
-    "nl": "7. Cookies"
+    "nl": "7. Cookies",
+    "zh": "7. Cookie"
   },
   "privacy_short.s7_text": {
     "fr": "<strong>Cookies techniques essentiels</strong> (paiement, sécurité) : toujours actifs. <strong>Cookies analytiques (Google Analytics 4) et marketing</strong> : déposés uniquement avec votre consentement via le bandeau cookies. Vous pouvez les refuser ou modifier votre choix à tout moment.",
     "en": "<strong>Essential technical cookies</strong> (payment, security): always active. <strong>Analytics (Google Analytics 4) and marketing cookies</strong>: only set with your consent via the cookie banner. You can refuse them or change your choice at any time.",
-    "nl": "<strong>Essentiële technische cookies</strong> (betaling, beveiliging): altijd actief. <strong>Analytische cookies (Google Analytics 4) en marketingcookies</strong>: alleen met uw toestemming via de cookiebanner. U kunt ze weigeren of uw keuze op elk moment wijzigen."
+    "nl": "<strong>Essentiële technische cookies</strong> (betaling, beveiliging): altijd actief. <strong>Analytische cookies (Google Analytics 4) en marketingcookies</strong>: alleen met uw toestemming via de cookiebanner. U kunt ze weigeren of uw keuze op elk moment wijzigen.",
+    "zh": "<strong>必要的技术性 Cookie</strong>（支付、安全）：始终启用。<strong>分析类 Cookie（Google Analytics 4）和营销类 Cookie</strong>：仅在您通过 Cookie 横幅同意后才会设置。您可以随时拒绝或更改您的选择。"
   },
   "privacy_short.s8_title": {
     "fr": "8. Réclamation",
     "en": "8. Complaint",
-    "nl": "8. Klacht"
+    "nl": "8. Klacht",
+    "zh": "8. 投诉"
   },
   "privacy_short.s8_text": {
     "fr": "Autorité de Protection des Données (APD) Belgique :<br>📞 +32 2 274 48 00<br>📧 <a href='mailto:contact@apd-gba.be'>contact@apd-gba.be</a><br>🌐 <a href='https://www.apd-gba.be'>www.apd-gba.be</a>",
     "en": "Belgian Data Protection Authority (APD):<br>📞 +32 2 274 48 00<br>📧 <a href='mailto:contact@apd-gba.be'>contact@apd-gba.be</a><br>🌐 <a href='https://www.apd-gba.be'>www.apd-gba.be</a>",
-    "nl": "Gegevensbeschermingsautoriteit (GBA) België:<br>📞 +32 2 274 48 00<br>📧 <a href='mailto:contact@apd-gba.be'>contact@apd-gba.be</a><br>🌐 <a href='https://www.apd-gba.be'>www.apd-gba.be</a>"
+    "nl": "Gegevensbeschermingsautoriteit (GBA) België:<br>📞 +32 2 274 48 00<br>📧 <a href='mailto:contact@apd-gba.be'>contact@apd-gba.be</a><br>🌐 <a href='https://www.apd-gba.be'>www.apd-gba.be</a>",
+    "zh": "比利时数据保护局（APD）：<br>📞 +32 2 274 48 00<br>📧 <a href='mailto:contact@apd-gba.be'>contact@apd-gba.be</a><br>🌐 <a href='https://www.apd-gba.be'>www.apd-gba.be</a>"
   },
   "privacy_short.s9_title": {
     "fr": "9. Modifications",
     "en": "9. Changes",
-    "nl": "9. Wijzigingen"
+    "nl": "9. Wijzigingen",
+    "zh": "9. 修订"
   },
   "privacy_short.s9_date": {
     "fr": "<strong>Dernière mise à jour :</strong> 17 octobre 2026",
     "en": "<strong>Last updated:</strong> 17 October 2026",
-    "nl": "<strong>Laatst bijgewerkt:</strong> 17 oktober 2026"
+    "nl": "<strong>Laatst bijgewerkt:</strong> 17 oktober 2026",
+    "zh": "<strong>最后更新：</strong>2026 年 10 月 17 日"
   },
   "privacy_short.footer_copyright": {
     "fr": "© 2026 JCODE Agency —",
     "en": "© 2026 JCODE Agency —",
-    "nl": "© 2026 JCODE Agency —"
+    "nl": "© 2026 JCODE Agency —",
+    "zh": "© 2026 JCODE Agency — <a href='https://cs268.github.io/code-agency/'>返回网站</a>"
   },
   "privacy_short.footer_back": {
     "fr": "Retour au site",
@@ -797,7 +838,8 @@
   "privacy_short.footer_law": {
     "fr": "Conforme au RGPD et à la loi belge du 30 juillet 2018.",
     "en": "Compliant with GDPR and Belgian law of July 30, 2018.",
-    "nl": "Conform de AVG en de Belgische wet van 30 juli 2018."
+    "nl": "Conform de AVG en de Belgische wet van 30 juli 2018.",
+    "zh": "符合 GDPR 及比利时 2018 年 7 月 30 日法律。"
   },
   "terms.back": {
     "fr": "← Retour au site",
@@ -3558,32 +3600,38 @@
   "privacy_short.studio_title": {
     "fr": "10. Studio IA Vidéo",
     "en": "10. AI Video Studio",
-    "nl": "10. AI-videostudio"
+    "nl": "10. AI-videostudio",
+    "zh": "10. AI 视频工作室"
   },
   "privacy_short.studio_intro": {
     "fr": "Lorsque vous utilisez le Studio IA Vidéo, nous traitons les éléments que vous fournissez pour générer votre vidéo :",
     "en": "When you use the AI Video Studio, we process what you provide in order to generate your video:",
-    "nl": "Wanneer u de AI-videostudio gebruikt, verwerken wij wat u aanlevert om uw video te genereren:"
+    "nl": "Wanneer u de AI-videostudio gebruikt, verwerken wij wat u aanlevert om uw video te genereren:",
+    "zh": "当您使用 AI 视频工作室时，我们会处理您提供的内容以生成视频："
   },
   "privacy_short.studio_data": {
     "fr": "Vos images et vos textes (message publicitaire, direction artistique, nom de marque). Une image peut contenir des données personnelles, par exemple un visage ; vous ne devez téléverser que des images que vous avez le droit d'utiliser.",
     "en": "Your images and texts (advertising message, artistic direction, brand name). An image may contain personal data, such as a face; you must only upload images you are entitled to use.",
-    "nl": "Uw afbeeldingen en teksten (reclameboodschap, artistieke richting, merknaam). Een afbeelding kan persoonsgegevens bevatten, bijvoorbeeld een gezicht; u mag alleen afbeeldingen uploaden die u mag gebruiken."
+    "nl": "Uw afbeeldingen en teksten (reclameboodschap, artistieke richting, merknaam). Een afbeelding kan persoonsgegevens bevatten, bijvoorbeeld een gezicht; u mag alleen afbeeldingen uploaden die u mag gebruiken.",
+    "zh": "您的图像和文字（广告文案、艺术指导、品牌名称）。图像可能包含个人数据，例如人脸；您只应上传您有权使用的图像。"
   },
   "privacy_short.studio_agnes": {
     "fr": "Ces éléments transitent par notre serveur, qui les transmet à notre prestataire de génération vidéo, Agnes (platform.agnes-ai.com), lequel les traite pour notre compte. Ce prestataire peut traiter les données en dehors de l'Union européenne.",
     "en": "These items pass through our server, which forwards them to our video generation provider, Agnes (platform.agnes-ai.com), which processes them on our behalf. This provider may process data outside the European Union.",
-    "nl": "Deze gegevens lopen via onze server, die ze doorstuurt naar onze aanbieder voor videogeneratie, Agnes (platform.agnes-ai.com), die ze in onze opdracht verwerkt. Deze aanbieder kan gegevens buiten de Europese Unie verwerken."
+    "nl": "Deze gegevens lopen via onze server, die ze doorstuurt naar onze aanbieder voor videogeneratie, Agnes (platform.agnes-ai.com), die ze in onze opdracht verwerkt. Deze aanbieder kan gegevens buiten de Europese Unie verwerken.",
+    "zh": "这些内容经由我们的服务器传输给我们的视频生成服务商 Agnes (platform.agnes-ai.com)，由其代表我们进行处理。该服务商可能在欧盟境外处理数据。"
   },
   "privacy_short.studio_retention": {
     "fr": "Notre serveur ne conserve pas de copie de vos images dans sa base de données. La durée de conservation des images et des vidéos par Agnes est régie par sa propre politique de confidentialité.",
     "en": "Our server does not keep a copy of your images in its database. How long Agnes keeps images and videos is governed by its own privacy policy.",
-    "nl": "Onze server bewaart geen kopie van uw afbeeldingen in zijn database. Hoe lang Agnes afbeeldingen en video's bewaart, wordt bepaald door haar eigen privacybeleid."
+    "nl": "Onze server bewaart geen kopie van uw afbeeldingen in zijn database. Hoe lang Agnes afbeeldingen en video's bewaart, wordt bepaald door haar eigen privacybeleid.",
+    "zh": "我们的服务器不会在其数据库中保留您图像的副本。Agnes 对图像和视频的保存期限由其自身的隐私政策规定。"
   },
   "privacy_short.studio_basis": {
     "fr": "Base légale : exécution du contrat (article 6.1.b du RGPD). Vous pouvez exercer vos droits comme indiqué à la section 5.",
     "en": "Legal basis: performance of the contract (Article 6.1.b GDPR). You can exercise your rights as described in section 5.",
-    "nl": "Rechtsgrond: uitvoering van de overeenkomst (artikel 6.1.b AVG). U kunt uw rechten uitoefenen zoals beschreven in sectie 5."
+    "nl": "Rechtsgrond: uitvoering van de overeenkomst (artikel 6.1.b AVG). U kunt uw rechten uitoefenen zoals beschreven in sectie 5.",
+    "zh": "法律依据：合同履行（GDPR 第 6 条第 1 款 b 项）。您可以按第 5 节所述行使您的权利。"
   },
   "terms.studio_title": {
     "fr": "11. Studio IA Vidéo",
@@ -3618,22 +3666,26 @@
   "privacy_short.studio_account": {
     "fr": "Pour votre abonnement, nous conservons votre adresse e-mail, votre identifiant client Stripe et le nombre de vidéos générées dans notre base de données (Supabase).",
     "en": "For your subscription, we keep your email address, your Stripe customer ID and the number of videos generated in our database (Supabase).",
-    "nl": "Voor uw abonnement bewaren wij uw e-mailadres, uw Stripe-klant-ID en het aantal gegenereerde video's in onze database (Supabase)."
+    "nl": "Voor uw abonnement bewaren wij uw e-mailadres, uw Stripe-klant-ID en het aantal gegenereerde video's in onze database (Supabase).",
+    "zh": "为了管理您的订阅，我们在数据库（Supabase）中保存您的电子邮件地址、Stripe 客户标识符以及已生成的视频数量。"
   },
   "privacy_short.s4_agnes": {
     "fr": "<strong>Agnes</strong> — génération des vidéos du Studio (images et textes transmis)",
     "en": "<strong>Agnes</strong> — generation of the Studio videos (images and texts sent)",
-    "nl": "<strong>Agnes</strong> — generatie van de Studio-video's (afbeeldingen en teksten doorgestuurd)"
+    "nl": "<strong>Agnes</strong> — generatie van de Studio-video's (afbeeldingen en teksten doorgestuurd)",
+    "zh": "<strong>Agnes</strong> — 工作室视频生成（传输图像和文字）"
   },
   "privacy_short.s4_supabase": {
     "fr": "<strong>Supabase</strong> — base de données des abonnements (e-mail, identifiant Stripe, nombre de vidéos générées)",
     "en": "<strong>Supabase</strong> — subscriptions database (email, Stripe customer ID, number of videos generated)",
-    "nl": "<strong>Supabase</strong> — database van de abonnementen (e-mail, Stripe-klant-ID, aantal gegenereerde video's)"
+    "nl": "<strong>Supabase</strong> — database van de abonnementen (e-mail, Stripe-klant-ID, aantal gegenereerde video's)",
+    "zh": "<strong>Supabase</strong> — 订阅数据库（电子邮件、Stripe 标识符、已生成视频数量）"
   },
   "privacy_short.s4_ga": {
     "fr": "<strong>Google Analytics 4</strong> — statistiques de fréquentation (uniquement avec votre consentement)",
     "nl": "<strong>Google Analytics 4</strong> — bezoekersstatistieken (alleen met uw toestemming)",
-    "en": "<strong>Google Analytics 4</strong> — visitor statistics (only with your consent)"
+    "en": "<strong>Google Analytics 4</strong> — visitor statistics (only with your consent)",
+    "zh": "<strong>Google Analytics 4</strong> — 访问统计（仅在您同意的情况下）"
   },
   "terms.s12_title": {
     "fr": "12. Garantie légale et règlement des litiges",
