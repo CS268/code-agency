@@ -40,6 +40,15 @@ UI = {
                    "augustus", "september", "oktober", "november", "december"],
         "fmt": "{day} {month} {year}",
     },
+    "zh": {
+        "cat": "自动化与 AI", "read": "分钟阅读", "more": "阅读文章 →",
+        "back": "← 返回博客", "rights": "© 2026 JCODE Agency。保留所有权利。",
+        "legal": "法律声明", "privacy": "隐私政策",
+        "home": "首页", "services": "服务", "blog": "博客", "start": "开始使用 →",
+        "months": ["1月", "2月", "3月", "4月", "5月", "6月", "7月",
+                   "8月", "9月", "10月", "11月", "12月"],
+        "fmt": "{year}年{month}{day}日",
+    },
 }
 
 TEMPLATE = """<!DOCTYPE html>
@@ -211,7 +220,7 @@ alts = {}
 for a in args[2:]:
     if "=" in a:
         k, v = a.split("=", 1)
-        if k in ("fr", "en", "nl"):
+        if k in ("fr", "en", "nl", "zh"):
             alts[k] = v
 ui = UI[lang]
 
@@ -297,7 +306,7 @@ if not sm_style:
 url = "%s/%s/blog/%s" % (BASE, lang, filename)
 alts.setdefault(lang, "/%s/blog/%s" % (lang, filename))
 hreflang_lines = []
-for code in ("fr", "en", "nl"):
+for code in ("fr", "en", "nl", "zh"):
     if code in alts:
         hreflang_lines.append('    <link rel="alternate" hreflang="%s" href="%s%s">' % (code, BASE, alts[code]))
 if "fr" in alts:
