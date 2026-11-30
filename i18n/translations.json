@@ -2110,11 +2110,6 @@
     "en": "📄 Export to PDF",
     "nl": "📄 Exporteren naar PDF"
   },
-  "index.meta.title": {
-    "fr": "JCODE Agency — Sites Web & Marketing Automatisé par IA",
-    "en": "JCODE Agency — Websites & AI-Powered Marketing",
-    "nl": "JCODE Agency — Websites & Geautomatiseerde Marketing door AI"
-  },
   "index.meta.description": {
     "fr": "JCODE Agency équipe votre commerce : création de site, AI Concierge, VideoCreator, Studio Marketing et AI Analytics.",
     "en": "JCODE Agency equips your business: website creation, AI Concierge, VideoCreator, Studio Marketing and AI Analytics.",
@@ -2143,16 +2138,6 @@
     "en": "Website, videos, ads, compliance audits, quote follow-ups, automations: JCODE puts an army of AI agents to work for you.",
     "nl": "Website, video’s, advertenties, compliance-audit, offerteopvolging, automatisaties: JCODE zet een leger van AI-agents voor je aan het werk.",
     "zh": "网站、视频、广告、合规审计、报价跟进、自动化：JCODE 让一支 AI 智能体大军为您工作。"
-  },
-  "index.hero.ctaPrimary": {
-    "fr": "Voir la promo →",
-    "en": "View promo →",
-    "nl": "Bekijk promo →"
-  },
-  "index.hero.ctaSecondary": {
-    "fr": "Voir les services",
-    "en": "View services",
-    "nl": "Bekijk diensten"
   },
   "index.hero.statAgents": {
     "fr": "Agents IA actifs",
@@ -2202,21 +2187,11 @@
     "nl": "Reserveringen",
     "zh": "预订"
   },
-  "index.hero.floatCopywriting": {
-    "fr": "🤖 Agent Copywriting",
-    "en": "🤖 Copywriting Agent",
-    "nl": "🤖 Copywriting Agent"
-  },
   "index.hero.floatVideo": {
     "fr": "📹 Agent Vidéo",
     "en": "📹 Video Agent",
     "nl": "📹 Video Agent",
     "zh": "📹 视频智能体"
-  },
-  "index.hero.floatOutreach": {
-    "fr": "📧 Agent Outreach",
-    "en": "📧 Outreach Agent",
-    "nl": "📧 Outreach Agent"
   },
   "index.hero.floatAds": {
     "fr": "📣 Agent Ads",
@@ -2248,11 +2223,6 @@
     "nl": "🌐 Website Agent",
     "zh": "🌐 网站智能体"
   },
-  "index.trust.label": {
-    "fr": "Propulsé par les meilleures technologies",
-    "en": "Powered by the best technologies",
-    "nl": "Aangedreven door de beste technologieën"
-  },
   "index.services.tag": {
     "fr": "Nos Services",
     "en": "Our Services",
@@ -2271,26 +2241,6 @@
     "nl": "Elke agent is gespecialiseerd in een specifieke missie om uw bedrijf moeiteloos te laten groeien.",
     "zh": "每个智能体专注于一项明确的任务，轻松助力您的业务增长。"
   },
-  "index.services.brandbuilder.title": {
-    "fr": "BrandBuilder",
-    "en": "BrandBuilder",
-    "nl": "BrandBuilder"
-  },
-  "index.services.brandbuilder.desc": {
-    "fr": "Identité visuelle complète : logo, palette, typographie, site web pro avec pages clés, et calendrier de contenu sur mesure.",
-    "en": "Complete visual identity: logo, color palette, typography, professional website with key pages, and custom content calendar.",
-    "nl": "Volledige visuele identiteit: logo, kleurenpalet, typografie, professionele website met sleutelpagina's en contentkalender op maat."
-  },
-  "index.services.copymaster.title": {
-    "fr": "CopyMaster",
-    "en": "CopyMaster",
-    "nl": "CopyMaster"
-  },
-  "index.services.copymaster.desc": {
-    "fr": "Rédaction SEO optimisée pour vos annonces commerce, descriptions captivantes, et contenu de blog qui convertit les visiteurs.",
-    "en": "SEO-optimized writing for your business listings, captivating descriptions, and blog content that converts visitors.",
-    "nl": "SEO-geoptimaliseerd schrijven voor uw bedrijfsvermeldingen, boeiende beschrijvingen en blogcontent die bezoekers converteert."
-  },
   "index.services.videocreator.title": {
     "fr": "VideoCreator",
     "en": "VideoCreator",
@@ -2303,21 +2253,6 @@
     "nl": "Geautomatiseerde videoproductie: vastgoedbeelden, Instagram/TikTok reels en virale content om uw zichtbaarheid te maximaliseren.",
     "zh": "自动化视频制作：房源视觉素材、Instagram/TikTok 短视频，以及能最大化您曝光度的爆款内容。"
   },
-  "index.services.videocreator.badge": {
-    "fr": "⏳ Bientôt disponible — Q1 2027",
-    "en": "⏳ Coming soon — Q1 2027",
-    "nl": "⏳ Binnenkort beschikbaar — Q1 2027"
-  },
-  "index.services.outreach.title": {
-    "fr": "Outreach Pro",
-    "en": "Outreach Pro",
-    "nl": "Outreach Pro"
-  },
-  "index.services.outreach.desc": {
-    "fr": "Prospection automatisée de commerçants : scraping ciblé, emails personnalisés, et suivi intelligent des leads.",
-    "en": "Automated prospecting of merchants: targeted scraping, personalized emails, and intelligent lead follow-up.",
-    "nl": "Geautomatiseerde prospectie van zelfstandigen: gerichte scraping, gepersonaliseerde e-mails en intelligente leadopvolging."
-  },
   "index.services.analytics.title": {
     "fr": "Analytics AI",
     "en": "Analytics AI",
@@ -2329,16 +2264,6 @@
     "en": "Paste your website address: the AI analyses it and checks its compliance with the laws of the United States, the United Kingdom and the European Union.",
     "nl": "Plak het adres van uw website: de AI analyseert het en controleert de naleving van de wetgeving van de Verenigde Staten, het Verenigd Koninkrijk en de Europese Unie.",
     "zh": "粘贴您的网站地址：AI 会对其进行分析，并检查其是否符合美国、英国和欧盟的法律法规。"
-  },
-  "index.services.orchestrator.title": {
-    "fr": "Agent Orchestrator",
-    "en": "Agent Orchestrator",
-    "nl": "Agent Orchestrator"
-  },
-  "index.services.orchestrator.desc": {
-    "fr": "Coordination intelligente de vos 8 modules IA. Chaque module communique, se délègue des tâches, et optimise son workflow.",
-    "en": "Intelligent coordination of your 8 AI modules. Each module communicates, delegates tasks, and optimizes its workflow.",
-    "nl": "Intelligente coördinatie van uw 8 AI-modules. Elk module communiceert, delegeert taken en optimaliseert zijn workflow."
   },
   "index.offer.tag": {
     "fr": "Nos Offres",
@@ -2652,210 +2577,10 @@
     "nl": "💡 <strong style=\"color: #fff;\">Tip:</strong> Begin met het Teaser-pakket voor 399€ en voeg opties toe wanneer u klaar bent. Geen verplichting, op elk moment upgraden.",
     "zh": "💡 <strong style=\"color: #fff;\">提示：</strong>先从 €399 的 Teaser 套餐开始，准备好后再添加选项。无需承诺，随时升级。"
   },
-  "index.concierge.tag": {
-    "fr": "✨ NOUVEAU — AI CONCIERGE",
-    "en": "✨ NEW — AI CONCIERGE",
-    "nl": "✨ NIEUW — AI CONCIERGE"
-  },
-  "index.concierge.title": {
-    "fr": "Votre Partenaire Automatisation IA",
-    "en": "Your AI Automation Partner",
-    "nl": "Uw partner in IA-automatisering"
-  },
-  "index.concierge.subtitle_html": {
-    "fr": "Done-with-you : on construit <strong style=\"color:#00f0ff;\">ensemble</strong> votre automatisation. 2 appels de 45 min/mois + DM illimité + Hub Notion personnalisé.",
-    "en": "Done-with-you: we build your automation <strong style=\"color:#00f0ff;\">together</strong>. 2 x 45 min calls/month + unlimited DM + custom Notion Hub.",
-    "nl": "Done-with-you: samen bouwen we uw automatisering. 2 calls van 45 min/maand + onbeperkt DM + gepersonaliseerde Notion Hub."
-  },
-  "index.concierge.phase1.title": {
-    "fr": "1. Audit",
-    "en": "1. Audit",
-    "nl": "1. Audit"
-  },
-  "index.concierge.phase1.desc": {
-    "fr": "Cartographie de vos processus",
-    "en": "Mapping your processes",
-    "nl": "In kaart brengen van uw processen"
-  },
-  "index.concierge.phase2.title": {
-    "fr": "2. Optimize",
-    "en": "2. Optimize",
-    "nl": "2. Optimize"
-  },
-  "index.concierge.phase2.desc": {
-    "fr": "Suppression des étapes inutiles",
-    "en": "Removing unnecessary steps",
-    "nl": "Verwijderen van onnodige stappen"
-  },
-  "index.concierge.phase3.title": {
-    "fr": "3. Automate",
-    "en": "3. Automate",
-    "nl": "3. Automate"
-  },
-  "index.concierge.phase3.desc": {
-    "fr": "Déploiement IA + Make.com",
-    "en": "AI + Make.com deployment",
-    "nl": "IA + Make.com implementatie"
-  },
-  "index.concierge.cta": {
-    "fr": "Réserver un appel découverte gratuit →",
-    "en": "Book a free discovery call →",
-    "nl": "Boek een gratis kennismakingsgesprek →"
-  },
-  "index.concierge.pricing.starter.name": {
-    "fr": "Starter",
-    "en": "Starter",
-    "nl": "Starter"
-  },
-  "index.concierge.pricing.starter.f1": {
-    "fr": "<strong>2 appels</strong> de 45 min/mois",
-    "en": "<strong>2 calls</strong> x 45 min/month",
-    "nl": "<strong>2 calls</strong> van 45 min/maand"
-  },
-  "index.concierge.pricing.starter.f2": {
-    "fr": "<strong>DM illimité</strong> (réponse &lt;12h)",
-    "en": "<strong>Unlimited DM</strong> (response &lt;12h)",
-    "nl": "<strong>Onbeperkt DM</strong> (reactie &lt;12u)"
-  },
-  "index.concierge.pricing.starter.f3": {
-    "fr": "<strong>Hub Notion</strong> personnalisé",
-    "en": "<strong>Custom Notion Hub</strong>",
-    "nl": "<strong>Gepersonaliseerde Notion Hub</strong>"
-  },
-  "index.concierge.pricing.starter.f4": {
-    "fr": "<strong>2 skills Claude</strong>/mois",
-    "en": "<strong>2 Claude skills</strong>/month",
-    "nl": "<strong>2 Claude skills</strong>/maand"
-  },
-  "index.concierge.pricing.pro.name": {
-    "fr": "Pro",
-    "en": "Pro",
-    "nl": "Pro"
-  },
-  "index.concierge.pricing.pro.popular": {
-    "fr": "POPULAIRE",
-    "en": "POPULAR",
-    "nl": "POPULAIR"
-  },
-  "index.concierge.pricing.pro.f1": {
-    "fr": "Tout <strong>Starter</strong> +",
-    "en": "Everything in <strong>Starter</strong> +",
-    "nl": "Alles van <strong>Starter</strong> +"
-  },
-  "index.concierge.pricing.pro.f2": {
-    "fr": "<strong>Skills Claude illimités</strong>",
-    "en": "<strong>Unlimited Claude skills</strong>",
-    "nl": "<strong>Onbeperkte Claude skills</strong>"
-  },
-  "index.concierge.pricing.pro.f3": {
-    "fr": "<strong>Workflows Make.com</strong>",
-    "en": "<strong>Make.com workflows</strong>",
-    "nl": "<strong>Make.com workflows</strong>"
-  },
-  "index.concierge.pricing.pro.f4": {
-    "fr": "<strong>Support prioritaire</strong> DM",
-    "en": "<strong>Priority DM support</strong>",
-    "nl": "<strong>Prioritaire DM-support</strong>"
-  },
-  "index.concierge.pricing.pro.f5": {
-    "fr": "<strong>Rapports bi-mensuels</strong>",
-    "en": "<strong>Bi-monthly reports</strong>",
-    "nl": "<strong>Tweemaandelijkse rapporten</strong>"
-  },
-  "index.concierge.pricing.elite.name": {
-    "fr": "Elite",
-    "en": "Elite",
-    "nl": "Elite"
-  },
-  "index.concierge.pricing.elite.f1": {
-    "fr": "Tout <strong>Pro</strong> +",
-    "en": "Everything in <strong>Pro</strong> +",
-    "nl": "Alles van <strong>Pro</strong> +"
-  },
-  "index.concierge.pricing.elite.f2": {
-    "fr": "<strong>Accès prioritaire</strong> (4 appels/mois)",
-    "en": "<strong>Priority access</strong> (4 calls/month)",
-    "nl": "<strong>Prioritaire toegang</strong> (4 calls/maand)"
-  },
-  "index.concierge.pricing.elite.f3": {
-    "fr": "<strong>Rapports mensuels</strong> + ROI",
-    "en": "<strong>Monthly reports</strong> + ROI",
-    "nl": "<strong>Maandelijkse rapporten</strong> + ROI"
-  },
-  "index.concierge.pricing.elite.f4": {
-    "fr": "<strong>Stratégie IA trimestrielle</strong>",
-    "en": "<strong>Quarterly IA strategy</strong>",
-    "nl": "<strong>Driemaandelijkse IA-strategie</strong>"
-  },
-  "index.concierge.pricing.elite.f5": {
-    "fr": "<strong>Slack/Discord dédié</strong>",
-    "en": "<strong>Dedicated Slack/Discord</strong>",
-    "nl": "<strong>Toegewijde Slack/Discord</strong>"
-  },
-  "index.concierge.pricing.cta": {
-    "fr": "Commencer",
-    "en": "Get started",
-    "nl": "Aan de slag"
-  },
-  "index.concierge.pricing.perMonth": {
-    "fr": "/mois",
-    "en": "/month",
-    "nl": "/maand"
-  },
-  "index.how.tag": {
-    "fr": "Processus",
-    "en": "Process",
-    "nl": "Proces"
-  },
-  "index.how.title": {
-    "fr": "Comment ça marche ?",
-    "en": "How does it work?",
-    "nl": "Hoe werkt het?"
-  },
-  "index.how.subtitle": {
-    "fr": "De l'inscription à vos premiers résultats en 4 étapes simples.",
-    "en": "From sign-up to your first results in 4 simple steps.",
-    "nl": "Van aanmelding tot uw eerste resultaten in 4 eenvoudige stappen."
-  },
-  "index.how.step1.title": {
-    "fr": "Réservez votre package",
-    "en": "Book your package",
-    "nl": "Boek uw pakket"
-  },
   "index.how.step1.desc": {
     "fr": "Choisissez le Teaser Package à 399€ et finalisez votre paiement sécurisé en 2 minutes.",
     "en": "Choose the Teaser Package at €399 and finalize your secure payment in 2 minutes.",
     "nl": "Kies het Teaser Pakket voor 399€ en voltooi uw veilige betaling in 2 minuten."
-  },
-  "index.how.step2.title": {
-    "fr": "Onboarding IA",
-    "en": "AI Onboarding",
-    "nl": "AI Onboarding"
-  },
-  "index.how.step2.desc": {
-    "fr": "Nos agents analysent votre propriété, votre marché local, et votre concurrence.",
-    "en": "Our agents analyze your property, your local market, and your competition.",
-    "nl": "Onze agents analyseren uw eigendom, uw lokale markt en uw concurrentie."
-  },
-  "index.how.step3.title": {
-    "fr": "Déploiement auto",
-    "en": "Auto deployment",
-    "nl": "Automatische implementatie"
-  },
-  "index.how.step3.desc": {
-    "fr": "Vos agents IA se mettent au travail : contenu, vidéos, prospection — 24/7.",
-    "en": "Your AI agents get to work: content, videos, prospecting — 24/7.",
-    "nl": "Uw AI-agents gaan aan het werk: content, video's, prospectie — 24/7."
-  },
-  "index.how.step4.title": {
-    "fr": "Résultats mesurés",
-    "en": "Measured results",
-    "nl": "Gemeten resultaten"
-  },
-  "index.how.step4.desc": {
-    "fr": "Suivez vos performances en temps réel sur votre dashboard personnalisé.",
-    "en": "Track your performance in real-time on your personalized dashboard.",
-    "nl": "Volg uw prestaties in realtime op uw gepersonaliseerde dashboard."
   },
   "index.contact.tag": {
     "fr": "Contact",
