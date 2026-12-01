@@ -144,7 +144,7 @@ if (payments) {
   payments.startBackgroundTasks();
 }
 
-app.post('/api/studio-video/generate', upload.array('files', 9), async (req, res) => {
+app.post('/api/studio-video/admin-generate', upload.array('files', 9), async (req, res) => {
   try {
     const { mode, prompt, lang = "fr", duration = "5" } = req.body;
     const { pin: _omitPin, ...safeBody } = req.body || {};
