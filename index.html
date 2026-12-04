@@ -388,6 +388,21 @@
             margin-top: 0.25rem;
         }
 
+        .hero-proof {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            align-items: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--gray-light);
+            letter-spacing: 0.01em;
+        }
+        .hero-proof .proof-sep { opacity: 0.5; }
+
         /* Hero Visual */
         .hero-visual {
             position: relative;
@@ -1087,6 +1102,7 @@
             .hero-title { font-size: 3rem; }
             .hero-subtitle { margin-left: auto; margin-right: auto; }
             .hero-cta-group { justify-content: center; }
+            .hero-proof { justify-content: center; }
             .hero-stats { justify-content: center; }
             .hero-visual { order: -1; }
             .hero-card { max-width: 400px; margin: 0 auto; }
@@ -1314,30 +1330,26 @@
             <div class="hero-content">
                 <div class="hero-badge animate-fade-in-up delay-1">
                     <span class="dot"></span>
-                    <span data-i18n="index.hero.badge">6 modules IA déployés</span>
+                    <span data-i18n="index.hero.badge">Audit gratuit de votre site</span>
                 </div>
                 <h1 class="hero-title animate-fade-in-up delay-2">
-                    <span data-i18n="index.hero.titleLine1">Vos clients vous cherchent.</span><br>
-                    <span class="gradient-text" data-i18n="index.hero.titleLine2">Vos agents IA les trouvent.</span>
+                    <span data-i18n="index.hero.titleLine1">Un site qui vous ramène des clients.</span><br>
+                    <span class="gradient-text" data-i18n="index.hero.titleLine2">Dès 399 €.</span>
                 </h1>
                 <p class="hero-subtitle animate-fade-in-up delay-3" data-i18n="index.hero.subtitle">
-                    Site web, vidéos, pubs, audit de conformité, relances de devis, automatisations : JCODE met une armée d’agents IA au travail pour vous.
+                    Création de site web, de vidéos et de publicités. Le prix est affiché avant de commencer, pas de devis qui traîne.
                 </p>
-                <div class="hero-stats animate-fade-in-up delay-5">
-                    <div class="stat-item">
-                        <div class="stat-number">6</div>
-                        <div class="stat-label" data-i18n="index.hero.statAgents">Agents IA actifs</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">3</div>
-                        <div class="stat-label" data-i18n="index.hero.statPackages">Packages disponibles</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">0h</div>
-                        <div class="stat-label" data-i18n="index.hero.statManual">De travail manuel</div>
-                    </div>
-                
-</div>
+                <div class="hero-cta-group animate-fade-in-up delay-4">
+                    <a href="/site-web.html#offre" class="btn btn-primary" data-i18n="index.hero.ctaPrimary">Voir les tarifs</a>
+                    <a href="/analytics-ai/" class="btn btn-secondary" data-i18n="index.hero.ctaSecondary">Tester mon site gratuitement</a>
+                </div>
+                <div class="hero-proof animate-fade-in-up delay-5">
+                    <span data-i18n="index.hero.proofPrices">Prix affichés</span>
+                    <span class="proof-sep" aria-hidden="true">·</span>
+                    <span data-i18n="index.hero.proofLanguages">Site en 4 langues</span>
+                    <span class="proof-sep" aria-hidden="true">·</span>
+                    <span data-i18n="index.hero.proofAudit">Audit gratuit</span>
+                </div>
             </div>
             <div class="hero-visual animate-fade-in delay-3">
                 <div class="hero-card">

@@ -388,6 +388,21 @@
             margin-top: 0.25rem;
         }
 
+        .hero-proof {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.75rem;
+            align-items: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255,255,255,0.08);
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--gray-light);
+            letter-spacing: 0.01em;
+        }
+        .hero-proof .proof-sep { opacity: 0.5; }
+
         /* Hero Visual */
         .hero-visual {
             position: relative;
@@ -1087,6 +1102,7 @@
             .hero-title { font-size: 3rem; }
             .hero-subtitle { margin-left: auto; margin-right: auto; }
             .hero-cta-group { justify-content: center; }
+            .hero-proof { justify-content: center; }
             .hero-stats { justify-content: center; }
             .hero-visual { order: -1; }
             .hero-card { max-width: 400px; margin: 0 auto; }
@@ -1314,28 +1330,24 @@
             <div class="hero-content">
                 <div class="hero-badge animate-fade-in-up delay-1">
                     <span class="dot"></span>
-                    <span data-i18n="index.hero.badge">已部署 6 个 AI 模块</span>
+                    <span data-i18n="index.hero.badge">免费网站检测</span>
                 </div>
                 <h1 class="hero-title animate-fade-in-up delay-2">
-                    <span data-i18n="index.hero.titleLine1">您的客户正在找您。</span><br>
-                    <span class="gradient-text" data-i18n="index.hero.titleLine2">您的 AI 智能体帮您找到他们。</span>
+                    <span data-i18n="index.hero.titleLine1">能为您带来客户的网站。</span><br>
+                    <span class="gradient-text" data-i18n="index.hero.titleLine2">399欧元起。</span>
                 </h1>
-                <p class="hero-subtitle animate-fade-in-up delay-3" data-i18n="index.hero.subtitle">网站、视频、广告、合规审计、报价跟进、自动化：JCODE 让一支 AI 智能体大军为您工作。</p>
-                <div class="hero-stats animate-fade-in-up delay-5">
-                    <div class="stat-item">
-                        <div class="stat-number">6</div>
-                        <div class="stat-label" data-i18n="index.hero.statAgents">活跃的 AI 智能体</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">3</div>
-                        <div class="stat-label" data-i18n="index.hero.statPackages">可选套餐</div>
-                    </div>
-                    <div class="stat-item">
-                        <div class="stat-number">0h</div>
-                        <div class="stat-label" data-i18n="index.hero.statManual">手动工作</div>
-                    </div>
-                
-</div>
+                <p class="hero-subtitle animate-fade-in-up delay-3" data-i18n="index.hero.subtitle">网站、视频和广告制作。价格提前公布，没有拖拖拉拉的报价。</p>
+                <div class="hero-cta-group animate-fade-in-up delay-4">
+                    <a href="/site-web.html#offre" class="btn btn-primary" data-i18n="index.hero.ctaPrimary">查看价格</a>
+                    <a href="/analytics-ai/" class="btn btn-secondary" data-i18n="index.hero.ctaSecondary">免费检测我的网站</a>
+                </div>
+                <div class="hero-proof animate-fade-in-up delay-5">
+                    <span data-i18n="index.hero.proofPrices">价格透明</span>
+                    <span class="proof-sep" aria-hidden="true">·</span>
+                    <span data-i18n="index.hero.proofLanguages">4种语言网站</span>
+                    <span class="proof-sep" aria-hidden="true">·</span>
+                    <span data-i18n="index.hero.proofAudit">免费检测</span>
+                </div>
             </div>
             <div class="hero-visual animate-fade-in delay-3">
                 <div class="hero-card">

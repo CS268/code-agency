@@ -2116,28 +2116,58 @@
     "nl": "JCODE Agency rust uw zaak uit: websitecreatie, AI Concierge, VideoCreator, Studio Marketing en AI Analytics."
   },
   "index.hero.badge": {
-    "fr": "6 modules IA déployés",
-    "en": "6 AI modules deployed",
-    "nl": "6 AI-modules ingezet",
-    "zh": "已部署 6 个 AI 模块"
+    "fr": "Audit gratuit de votre site",
+    "en": "Free audit of your website",
+    "nl": "Gratis audit van uw website",
+    "zh": "免费网站检测"
   },
   "index.hero.titleLine1": {
-    "fr": "Vos clients vous cherchent.",
-    "en": "Your customers are looking for you.",
-    "nl": "Je klanten zoeken jou.",
-    "zh": "您的客户正在找您。"
+    "fr": "Un site qui vous ramène des clients.",
+    "en": "A website that brings you customers.",
+    "nl": "Een website die u klanten oplevert.",
+    "zh": "能为您带来客户的网站。"
   },
   "index.hero.titleLine2": {
-    "fr": "Vos agents IA les trouvent.",
-    "en": "Your AI agents find them.",
-    "nl": "Je AI-agents vinden hen.",
-    "zh": "您的 AI 智能体帮您找到他们。"
+    "fr": "Dès 399 €.",
+    "en": "From €399.",
+    "nl": "Vanaf € 399.",
+    "zh": "399欧元起。"
   },
   "index.hero.subtitle": {
-    "fr": "Site web, vidéos, pubs, audit de conformité, relances de devis, automatisations : JCODE met une armée d’agents IA au travail pour vous.",
-    "en": "Website, videos, ads, compliance audits, quote follow-ups, automations: JCODE puts an army of AI agents to work for you.",
-    "nl": "Website, video’s, advertenties, compliance-audit, offerteopvolging, automatisaties: JCODE zet een leger van AI-agents voor je aan het werk.",
-    "zh": "网站、视频、广告、合规审计、报价跟进、自动化：JCODE 让一支 AI 智能体大军为您工作。"
+    "fr": "Création de site web, de vidéos et de publicités. Le prix est affiché avant de commencer, pas de devis qui traîne.",
+    "en": "Website, video and ad creation. The price is shown upfront, no endless quotes.",
+    "nl": "Creatie van websites, video's en advertenties. De prijs staat vooraf vast, geen eindeloze offertes.",
+    "zh": "网站、视频和广告制作。价格提前公布，没有拖拖拉拉的报价。"
+  },
+  "index.hero.ctaPrimary": {
+    "fr": "Voir les tarifs",
+    "en": "See pricing",
+    "nl": "Bekijk de tarieven",
+    "zh": "查看价格"
+  },
+  "index.hero.ctaSecondary": {
+    "fr": "Tester mon site gratuitement",
+    "en": "Test my website for free",
+    "nl": "Test mijn website gratis",
+    "zh": "免费检测我的网站"
+  },
+  "index.hero.proofPrices": {
+    "fr": "Prix affichés",
+    "en": "Prices shown",
+    "nl": "Prijzen zichtbaar",
+    "zh": "价格透明"
+  },
+  "index.hero.proofLanguages": {
+    "fr": "Site en 4 langues",
+    "en": "Site in 4 languages",
+    "nl": "Site in 4 talen",
+    "zh": "4种语言网站"
+  },
+  "index.hero.proofAudit": {
+    "fr": "Audit gratuit",
+    "en": "Free audit",
+    "nl": "Gratis audit",
+    "zh": "免费检测"
   },
   "index.hero.statAgents": {
     "fr": "Agents IA actifs",
