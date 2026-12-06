@@ -127,6 +127,7 @@ export function createPayments({
   agnesBaseUrl,
   publicBaseUrl,
   fetchFn,
+  onStripeEvent, // MPT-PATCH : rappel optionnel appelé pour chaque événement Stripe
   stripe: stripeOverride,
   sharpLoader,
   submitRetryMs = SUBMIT_RETRY_MS,
@@ -242,6 +243,9 @@ export function createPayments({
       return res.status(400).send('invalid signature');
     }
     res.json({ received: true });
+    if (typeof onStripeEvent === 'function') { // MPT-PATCH
+      Promise.resolve(onStripeEvent(event)).catch((err) => console.error('onStripeEvent error:', err?.message));
+    }
     if (event.type === 'payment_intent.amount_capturable_updated') {
       handleAuthorized(event.data.object).catch((err) => console.error('handleAuthorized error:', err?.message));
     }

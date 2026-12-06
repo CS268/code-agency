@@ -100,6 +100,15 @@ const app = express();
 // sinon le rate-limit s'applique à tort à l'ensemble des visiteurs confondus
 app.set('trust proxy', 1);
 
+// MPT-PATCH : vidéo narrée (MoneyPrinterTurbo), commandes dans Supabase
+import { createMoneyPrinter } from './moneyprinter.js';
+const mpt = process.env.STRIPE_SECRET_KEY
+  ? createMoneyPrinter({
+      stripeSecretKey: process.env.STRIPE_SECRET_KEY,
+      publicBaseUrl: process.env.PUBLIC_BASE_URL || 'https://video.jcode.store',
+    })
+  : null;
+
 // --- Paiement Stripe : actif seulement si STRIPE_SECRET_KEY et STRIPE_WEBHOOK_SECRET sont définis (sinon accès par PIN) ---
 const payments = (process.env.STRIPE_SECRET_KEY && process.env.STRIPE_WEBHOOK_SECRET)
   ? createPayments({
@@ -109,6 +118,7 @@ const payments = (process.env.STRIPE_SECRET_KEY && process.env.STRIPE_WEBHOOK_SE
       agnesBaseUrl: AGNES_BASE_URL,
       publicBaseUrl: process.env.PUBLIC_BASE_URL || 'https://video.jcode.store',
       fetchFn: fetch,
+      onStripeEvent: mpt ? (event) => mpt.handleStripeEvent(event) : undefined, // MPT-PATCH
     })
   : null;
 console.log('[PAYMENTS]', payments ? 'Stripe actif' : 'desactive (acces par PIN)');
@@ -119,6 +129,7 @@ if (payments) {
 
 app.use(cors());
 registerMarketingStudio(app);
+if (mpt) { mpt.register(app); mpt.startBackgroundTasks(); } // MPT-PATCH
 app.use(express.json());
 registerAuditRequest(app);
 app.use('/uploads', express.static(UPLOAD_DIR));

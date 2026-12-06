@@ -59,3 +59,21 @@ export async function sendAuditRequest({ email, site, analysis, lang }) {
     text: `Nouvelle demande d'audit complet (langue : ${lang})\n\nSite : ${site}\nE-mail : ${email}\n\n--- Résultat de l'analyse fourni par le visiteur ---\n${analysis || '(aucun résultat fourni)'}\n`,
   });
 }
+
+export async function sendVideoDelivery(to, link, lang = 'fr') {
+  const t = getTransporter();
+  if (!t) throw new Error('Envoi email non configure (variables MAGIC_MAIL_*)');
+  const TEXTS = {
+    fr: { subject: 'Votre vidéo jcode.store est prête', hello: 'Bonjour,', body: 'Votre vidéo est prête. Vous pouvez la télécharger ici (lien valable 7 jours) :', cta: 'Télécharger ma vidéo', bye: 'Merci pour votre confiance.' },
+    en: { subject: 'Your jcode.store video is ready', hello: 'Hello,', body: 'Your video is ready. You can download it here (link valid for 7 days):', cta: 'Download my video', bye: 'Thank you for your trust.' },
+    nl: { subject: 'Uw jcode.store-video is klaar', hello: 'Hallo,', body: 'Uw video is klaar. U kunt hem hier downloaden (link 7 dagen geldig):', cta: 'Mijn video downloaden', bye: 'Bedankt voor uw vertrouwen.' },
+  };
+  const x = TEXTS[lang] || TEXTS.fr;
+  await t.sendMail({
+    from: `jcode.store <${process.env.MAGIC_MAIL_USER}>`,
+    to,
+    subject: x.subject,
+    text: `${x.hello}\n\n${x.body}\n${link}\n\n${x.bye}`,
+    html: `<p>${x.hello}</p><p>${x.body}</p><p><a href="${link}">${x.cta}</a></p><p>${x.bye}</p>`,
+  });
+}
