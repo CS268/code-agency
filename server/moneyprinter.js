@@ -89,6 +89,9 @@ export function createMoneyPrinter({ stripeSecretKey, publicBaseUrl }) {
   }
 
   function register(app) {
+    // MPT-INFO : prix affiché sur la page de commande
+    app.get('/api/mpt/info', (req, res) => res.json({ priceCents: PRICE_CENTS, currency: 'eur' }));
+
     // --- Client : créer une commande ---
     app.post('/api/mpt/order', express.json({ limit: '20kb' }), async (req, res) => {
       try {
@@ -118,8 +121,8 @@ export function createMoneyPrinter({ stripeSecretKey, publicBaseUrl }) {
           payment_intent_data: { capture_method: 'manual', metadata: { mptOrderId: id } },
           client_reference_id: id,
           metadata: { mptOrderId: id },
-          success_url: `${publicBaseUrl}/?mpt=${id}`,
-          cancel_url: `${publicBaseUrl}/?cancelled=1`,
+          success_url: `${publicBaseUrl}/narree.html?mpt=${id}`,
+          cancel_url: `${publicBaseUrl}/narree.html?cancelled=1`,
         });
         const { error } = await supabase.from(TABLE).insert({
           id,
@@ -234,7 +237,7 @@ export function createMoneyPrinter({ stripeSecretKey, publicBaseUrl }) {
         }
         await setOrder(order.id, { status: 'delivered', error: null });
         const { data } = await supabase.storage.from(BUCKET).createSignedUrl(order.video_path, SIGNED_URL_S);
-        const link = data?.signedUrl || `${publicBaseUrl}/?mpt=${order.id}`;
+        const link = data?.signedUrl || `${publicBaseUrl}/narree.html?mpt=${order.id}`;
         try {
           await sendVideoDelivery(order.email, link, order.lang);
         } catch (err) {
