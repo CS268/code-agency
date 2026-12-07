@@ -1,4 +1,4 @@
-// Commandes "vidéo narrée" (MoneyPrinterTurbo).
+// Commandes "vidéo prompt" (MoneyPrinterTurbo).
 // Flux : paiement autorisé (non encaissé) -> file d'attente -> le Mac génère -> relecture
 // -> validation = encaissement + e-mail au client. Les commandes vivent dans Supabase (table mpt_orders).
 import { randomUUID, timingSafeEqual } from 'node:crypto';
@@ -103,7 +103,7 @@ export function createMoneyPrinter({ stripeSecretKey, publicBaseUrl }) {
         if (p.length < MIN_PROMPT || p.length > MAX_PROMPT) return res.status(400).json({ error: 'prompt_invalid' });
         if (!EMAIL_RE.test(mail) || mail.length > 200) return res.status(400).json({ error: 'email_invalid' });
         if (consent !== true && consent !== 'true') return res.status(400).json({ error: 'consent_required' });
-        const l = ['fr', 'en', 'nl'].includes(lang) ? lang : 'fr';
+        const l = ['fr', 'en', 'nl', 'zh'].includes(lang) ? lang : 'fr';
         const id = randomUUID();
         const session = await stripe.checkout.sessions.create({
           mode: 'payment',
@@ -114,15 +114,15 @@ export function createMoneyPrinter({ stripeSecretKey, publicBaseUrl }) {
               price_data: {
                 currency: 'eur',
                 unit_amount: PRICE_CENTS,
-                product_data: { name: 'Vidéo narrée sous-titrée (livraison sous 48 h)' },
+                product_data: { name: 'Vidéo prompt sous-titrée (livraison sous 48 h)' },
               },
             },
           ],
           payment_intent_data: { capture_method: 'manual', metadata: { mptOrderId: id } },
           client_reference_id: id,
           metadata: { mptOrderId: id },
-          success_url: `${publicBaseUrl}/narree.html?mpt=${id}`,
-          cancel_url: `${publicBaseUrl}/narree.html?cancelled=1`,
+          success_url: `${publicBaseUrl}/video-prompt.html?mpt=${id}`,
+          cancel_url: `${publicBaseUrl}/video-prompt.html?cancelled=1`,
         });
         const { error } = await supabase.from(TABLE).insert({
           id,
@@ -237,7 +237,7 @@ export function createMoneyPrinter({ stripeSecretKey, publicBaseUrl }) {
         }
         await setOrder(order.id, { status: 'delivered', error: null });
         const { data } = await supabase.storage.from(BUCKET).createSignedUrl(order.video_path, SIGNED_URL_S);
-        const link = data?.signedUrl || `${publicBaseUrl}/narree.html?mpt=${order.id}`;
+        const link = data?.signedUrl || `${publicBaseUrl}/video-prompt.html?mpt=${order.id}`;
         try {
           await sendVideoDelivery(order.email, link, order.lang);
         } catch (err) {
@@ -285,7 +285,7 @@ export function createMoneyPrinter({ stripeSecretKey, publicBaseUrl }) {
       return;
     }
     await setOrder(id, { status: 'queued', payment_intent_id: pi.id }, 'awaiting_payment');
-    await sendAlert('Nouvelle commande vidéo narrée', `Commande ${id}\nLangue : ${order.lang}\nPrompt : ${String(order.prompt).slice(0, 300)}`);
+    await sendAlert('Nouvelle commande vidéo prompt', `Commande ${id}\nLangue : ${order.lang}\nPrompt : ${String(order.prompt).slice(0, 300)}`);
   }
 
   async function tick() {

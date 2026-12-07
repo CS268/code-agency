@@ -66,6 +66,7 @@ export async function sendVideoDelivery(to, link, lang = 'fr') {
   const TEXTS = {
     fr: { subject: 'Votre vidéo jcode.store est prête', hello: 'Bonjour,', body: 'Votre vidéo est prête. Vous pouvez la télécharger ici (lien valable 7 jours) :', cta: 'Télécharger ma vidéo', bye: 'Merci pour votre confiance.' },
     en: { subject: 'Your jcode.store video is ready', hello: 'Hello,', body: 'Your video is ready. You can download it here (link valid for 7 days):', cta: 'Download my video', bye: 'Thank you for your trust.' },
+    zh: { subject: '您的 jcode.store 视频已完成', hello: '您好，', body: '您的视频已完成。您可以在此下载（链接 7 天内有效）：', cta: '下载我的视频', bye: '感谢您的信任。' },
     nl: { subject: 'Uw jcode.store-video is klaar', hello: 'Hallo,', body: 'Uw video is klaar. U kunt hem hier downloaden (link 7 dagen geldig):', cta: 'Mijn video downloaden', bye: 'Bedankt voor uw vertrouwen.' },
   };
   const x = TEXTS[lang] || TEXTS.fr;
